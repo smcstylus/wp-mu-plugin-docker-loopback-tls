@@ -1,0 +1,32 @@
+{
+    "name": "smcstylus/wp-mu-plugin-docker-loopback-tls",
+    "description": "A must-use plugin (mu-plugin) for WordPress in Docker: lets WordPress call https://*.localhost sites on the Docker host with certificate verification kept on, against your mkcert development CA.",
+    "type": "wordpress-muplugin",
+    "version": "2.1.1",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "wordpress",
+        "mu-plugin",
+        "must-use",
+        "docker",
+        "localhost",
+        "mkcert",
+        "tls"
+    ],
+    "homepage": "https://github.com/smcstylus/wp-mu-plugin-docker-loopback-tls",
+    "authors": [
+        {
+            "name": "Mihai Calin Simion",
+            "email": "simion.mihai.calin@gmail.com",
+            "homepage": "https://smcstylus.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/smcstylus/wp-mu-plugin-docker-loopback-tls/issues",
+        "source": "https://github.com/smcstylus/wp-mu-plugin-docker-loopback-tls"
+    },
+    "require": {
+        "php": ">=8.0"
+    }
+}
